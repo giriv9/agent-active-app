@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+langchain
+langchain-ollama
+langchain-community
+psycopg2-binary
+nest-asyncio
